@@ -1,0 +1,27 @@
+/* Minimal placeholder styling — flesh out alongside the dashboard markup.
+   Suggested status colors to wire up once the plant list renders:
+     overdue    -> red   (#dc2626)
+     due_today  -> amber (#d97706)
+     upcoming   -> green (#16a34a)
+*/
+
+:root {
+  color-scheme: light dark;
+  --overdue: #dc2626;
+  --due-today: #d97706;
+  --upcoming: #16a34a;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}

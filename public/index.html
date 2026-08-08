@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Plant Care Tracker</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <h1>🌿 Plant Care Tracker</h1>
+    <button id="add-plant-btn" type="button">+ Add plant</button>
+  </header>
+
+  <main>
+    <!--
+      TODO (implementation session):
+      - Render a table/card grid here from GET /api/plants: name, species,
+        location, next watering date (color-coded by watering_status:
+        overdue/due_today/upcoming), next fertilizing date (same), and
+        "Watered today" / "Fertilized today" quick-action buttons that hit
+        POST /api/plants/:id/water and /fertilize.
+      - Add plant modal/form: name, species, location, last watered date,
+        last fertilized date. Include a "Look up care info" step that calls
+        POST /api/plants/lookup with { query: species || name }, shows the
+        suggested watering/fertilizing interval + source (Perenual vs local
+        estimate) in editable fields, then POSTs to /api/plants to save.
+      - Edit plant: same form pre-filled, PUT /api/plants/:id: lets the user
+        override auto-fetched intervals manually at any time.
+    -->
+    <p id="plants-list-placeholder">Loading plants…</p>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

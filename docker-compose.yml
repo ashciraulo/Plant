@@ -1,0 +1,13 @@
+services:
+  plant-care-tracker:
+    build: .
+    container_name: plant-care-tracker
+    restart: unless-stopped
+    ports:
+      # Change the host-side port if 3000 is already taken on your server.
+      - "3000:3000"
+    env_file:
+      - .env
+    volumes:
+      # Persist the SQLite database outside the container.
+      - ./data:/app/data
